@@ -26,6 +26,24 @@ const totalCount = document.getElementById("totalCount");
 
 const notificationBox = document.getElementById("notificationBox");
 
+// ---------- NOTIFICATION ----------
+
+const notificationBell =
+document.getElementById("notificationBell");
+
+const notificationBadge =
+document.getElementById("notificationBadge");
+
+const notificationScreen =
+document.getElementById("notificationScreen");
+
+const notificationContent =
+document.getElementById("notificationContent");
+
+const backToProfile =
+document.getElementById("backToProfile");
+
+
 
 // ---------- BUTTON ----------
 
@@ -142,7 +160,7 @@ barcodeList.innerHTML += `<div class="barcode-item">  ${item.barcode} </div>`;
 });
 
 totalCount.innerText = data.length;
-
+updateNotification(data.length);
 
 
 checkButton.classList.remove("loading");
@@ -174,7 +192,7 @@ logoutBtn.onclick = function () {
     localStorage.removeItem("phone");
 
 profileScreen.style.display = "none";
-
+notificationScreen.style.display = "none";
 loginScreen.style.display = "block";
 
 phoneInput.value = "";
@@ -196,5 +214,93 @@ phoneInput.value = savedPhone;
 checkButton.click();
 
 }
+
+};
+
+// ==========================================
+// NOTIFICATION SYSTEM
+// ==========================================
+
+function updateNotification(count) {
+
+    count = Number(count) || 0;
+
+    if (count > 0) {
+
+        // Бараа ирсэн
+
+        notificationBell.classList.add("active");
+
+        notificationBadge.style.display = "block";
+
+        notificationContent.innerHTML = `
+
+            <div class="arrived-notification">
+
+                <i class="fa-solid fa-box-open"></i>
+
+                <p style="margin-top:15px;">
+
+                    Танд ${count} ачаа ирсэн байна
+
+                </p>
+
+            </div>
+
+        `;
+
+    }
+
+    else {
+
+        // Бараа ирээгүй
+
+        notificationBell.classList.remove("active");
+
+        notificationBadge.style.display = "none";
+
+        notificationContent.innerHTML = `
+
+            <div class="empty-notification">
+
+                <i class="fa-regular fa-bell"></i>
+
+                <p>
+
+                    Танд одоогоор бараа ирээгүй байна
+
+                </p>
+
+            </div>
+
+        `;
+
+    }
+
+}
+
+
+// ==========================================
+// OPEN NOTIFICATION
+// ==========================================
+
+notificationBell.onclick = function() {
+
+    profileScreen.style.display = "none";
+
+    notificationScreen.style.display = "block";
+
+};
+
+
+// ==========================================
+// BACK TO PROFILE
+// ==========================================
+
+backToProfile.onclick = function() {
+
+    notificationScreen.style.display = "none";
+
+    profileScreen.style.display = "block";
 
 };
