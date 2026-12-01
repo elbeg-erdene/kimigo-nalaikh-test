@@ -980,3 +980,199 @@ LOGIN FOOTER
     font-weight:bold;
 
 }
+/* =====================================
+NOTIFICATION BELL
+===================================== */
+
+.user-card {
+    position: relative;
+}
+
+.notification-bell {
+
+    position: absolute;
+
+    right: 18px;
+    top: 18px;
+
+    width: 48px;
+    height: 48px;
+
+    border: none;
+    background: transparent;
+
+    color: white;
+
+    font-size: 27px;
+
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.notification-badge {
+
+    position: absolute;
+
+    top: -2px;
+    right: -5px;
+
+    background: #ff3030;
+
+    color: white;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    padding: 3px 6px;
+
+    border-radius: 12px;
+
+    display: none;
+
+}
+
+/* BELL MOVEMENT */
+
+.notification-bell.active i {
+
+    animation: bellMove 1s ease-in-out infinite;
+
+}
+
+@keyframes bellMove {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+
+}
+
+
+/* =====================================
+NOTIFICATION PAGE
+===================================== */
+
+#notificationScreen {
+
+    padding: 22px;
+
+    min-height: 100vh;
+
+    animation: fadeIn .35s ease;
+
+}
+
+.notification-page-header {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    background: #2f9e44;
+
+    color: white;
+
+    padding: 17px;
+
+    border-radius: 14px;
+
+    margin-bottom: 25px;
+
+    box-shadow: 0 5px 12px rgba(0,0,0,.18);
+
+}
+
+.notification-page-header h2 {
+
+    font-size: 20px;
+
+}
+
+#backToProfile {
+
+    border: none;
+
+    background: transparent;
+
+    color: white;
+
+    font-size: 23px;
+
+    cursor: pointer;
+
+}
+
+.empty-notification {
+
+    background: #edf9ee;
+
+    border: 2px solid #228B22;
+
+    border-radius: 16px;
+
+    padding: 45px 15px;
+
+    text-align: center;
+
+    color: #287b38;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,.12);
+
+}
+
+.empty-notification i {
+
+    font-size: 45px;
+
+    margin-bottom: 18px;
+
+    opacity: .7;
+
+}
+
+.empty-notification p {
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    line-height: 27px;
+
+}
+
+
+/* ARRIVED CARGO NOTIFICATION */
+
+.arrived-notification {
+
+    background: #edf9ee;
+
+    border: 2px solid #228B22;
+
+    border-radius: 16px;
+
+    padding: 25px 15px;
+
+    color: #207a32;
+
+    font-size: 19px;
+
+    font-weight: bold;
+
+    text-align: center;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,.12);
+
+}
+
+
