@@ -160,7 +160,7 @@ barcodeList.innerHTML += `<div class="barcode-item">  ${item.barcode} </div>`;
 });
 
 totalCount.innerText = data.length;
-updateNotification(data.length);
+updateNotification(Number(totalCount.innerText));
 
 
 checkButton.classList.remove("loading");
