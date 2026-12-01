@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="mn">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>elbeg logistic</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="app-container">
+
+<!-- =========================
+LOGIN SCREEN
+========================== -->
+
+<section id="loginScreen">
+
+<!-- Logo Area -->
+
+<div class="logo-container">
+
+<img
+src="images/Snowy Mongolian Holiday Announcement.png"
+id="elbegLogo"
+class="logo"
+alt="Elbeg Cargo">
+
+
+    
+</div>
+
+
+<!-- Phone Input -->
+
+<div class="phone-container">
+
+<input
+id="phoneInput"
+type="tel"
+maxlength="8"
+autocomplete="off"
+placeholder="Утасны дугаараа оруулна уу">
+
+</div>
+
+
+<!-- Check Button -->
+
+<div class="button-container">
+
+<button id="checkButton">
+
+<span id="checkText">
+
+нэвтрэх
+
+</span>
+
+</button>
+
+</div>
+<!-- Free / Paid Address Buttons -->
+
+<div class="address-container">
+
+<button
+id="freeAddressBtn"
+class="menu-button">
+
+Үнэгүй карго<br>
+хаяг холбох
+
+</button>
+
+<button
+id="paidAddressBtn"
+class="menu-button">
+elbegcargo.com
+</button>
+
+</div>
+
+
+<!-- Social Icons -->
+
+<div class="social-container">
+
+<a
+href="https://www.facebook.com/share/1DVRCTTLTb/"
+target="_blank">
+
+<img
+src="images/facebook.png"
+class="social-icon"
+alt="Facebook">
+
+</a>
+
+<a
+href="https://maps.app.goo.gl/astjdERNgpi9dHYw8?g_st=ac"
+target="_blank">
+
+<img
+src="images/ma.png"
+class="social-icon"
+alt="Google Map">
+
+</a>
+
+</div>
+
+<footer class="login-footer">
+
+    <div class="login-footer-title">
+       Хаяг болон цагийн хуваарь :
+    </div>
+
+   <p>Даваа - Баасан <span>11:00 - 19:00</span></p>
+<p> Лхагва   <span> амарна</span></p>
+<p>Бямба - Ням  <span>11:00 - 17:00</span></p>
+<p><span > Эрдмийн оргил сургуулийн урд талд СОДОН үйлчилгээний төв дотор </span> </p>
+</footer>
+
+</section>
+
+
+
+
+
+<!-- =========================================
+PROFILE SCREEN
+========================================== -->
+
+<section
+id="profileScreen"
+style="display:none;">
+
+
+<!-- USER PHONE -->
+
+<div class="user-card">
+
+    <div class="user-title">
+        👤 Хэрэглэгчийн утас
+    </div>
+
+    <div id="profilePhone" class="user-number">
+        00000000
+    </div>
+
+</div>
+
+
+<!-- NOTIFICATION BOX -->
+
+<div id="notificationBox">
+
+  <div class="notice-header">
+    🍂  Өнөөдөр буюу 12/1-д амраад 3-дах өдөр ажиллахаар боллоо
+  </div>
+<p> 
+    
+
+</p>
+🍂 Манайх СОДОН төв рүү нүүсэн байгаа
+    
+<p> 
+    
+ 🍂 Үнэгүй каргогоор хүргэгдэх боломжгүй зарим барааг энгийн төлбөртэй каргогоор захиалан авах боломжтой байдаг.Та "Төлбөртэй карго хаяг холбох"-г дарж мэдээллээ аваарай
+</p>
+
+    
+
+<a
+  href="https://sites.google.com/view/kimigo-nalaikh/mn-%D1%82%D1%8D%D0%BC%D0%B4%D1%8D%D0%B3%D0%B3%D2%AF%D0%B9-%D0%B0%D1%87%D0%B0%D0%B0-%D1%85%D2%AF%D0%BB%D1%8D%D1%8D%D0%B6-%D0%B0%D0%B2%D0%B0%D1%85-%D1%85%D0%B0%D1%8F%D0%B3-%D1%85%D0%BE%D0%BB%D0%B1%D0%BE%D1%85/%D1%8F%D0%B0%D0%B3%D0%B0%D0%B0%D0%B4-%D0%B0%D0%BB%D0%B4%D0%B0%D0%BD%D0%B3%D0%B8-%D1%82%D0%BE%D0%BE%D1%86%D0%B4%D0%BE%D0%B3-%D0%B2%D1%8D?authuser=0"
+  target="_blank"
+  rel="noopener noreferrer"
+  style="
+    display:block;
+    width:max-content;
+    margin:12px 0 0 auto;
+    padding:10px 16px;
+    background:#62b82f;
+    color:#ffffff;
+    border:none;
+    border-radius:8px;
+    font-size:14px;
+    font-weight:bold;
+    text-decoration:none;
+    cursor:pointer;
+    box-shadow:0 4px 8px rgba(0,0,0,0.18);
+    box-sizing:border-box;
+  "
+>
+  Яагаад алданги тооцдог вэ?
+</a>
+</div>    
+    
+<!-- =========================
+Cargo Information
+========================== -->
+
+<div class="cargo-wrapper">
+
+<div class="cargo-box">
+
+<div class="cargo-title">
+
+Танд ирсэн бараа
+
+</div>
+
+<div
+id="barcodeList"
+class="barcode-list">
+
+</div>
+
+</div>
+
+
+
+<div class="count-box">
+
+<div class="cargo-title">
+
+Нийт тоо
+
+</div>
+
+<div
+id="totalCount"
+class="total-count">
+
+0
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+<!-- =========================
+Bottom Buttons
+========================== -->
+
+<div class="bottom-buttons">
+
+<button
+id="deliveryBtn">
+
+Хүргэлтэнд бүртгүүлэх
+
+</button>
+
+
+
+<button
+id="homeBtn">
+
+Төлбөртэй карго хаяг холбох
+
+</button>
+
+</div>
+
+
+
+
+<!-- Logout -->
+
+<div class="logout-area">
+
+<button
+id="logoutBtn">
+
+Гарах
+
+</button>
+
+</div>
+
+
+
+
+<!-- Footer -->
+
+<footer>
+
+<div class="footer-text">
+
+<p>
+
+Хаяг : Эрдмийн оргил сургуулийн урд талд СОДОН үйлчилгээний төв дотор
+
+
+
+
+</p>
+
+<p>
+
+Цагийн хуваарь :
+
+</p>
+
+<p>
+
+Даваа - Баасан
+11:00 - 19:00
+
+</p>
+<p>
+
+Лхагва  Амарна
+
+</p>
+
+    
+<p>
+
+Бямба - Ням
+11:00 - 17:00
+
+</p>
+
+</div>
+
+</footer>
+
+</section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
+
