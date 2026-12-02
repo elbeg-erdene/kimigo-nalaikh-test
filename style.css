@@ -73,7 +73,7 @@ padding:25px;
 /* ELBEG LOGO */
 
 .logo {
-    width: 300px !important;
+    width: 200px !important;
     max-width: none !important;
     height: auto !important;
     flex-shrink: 0;
